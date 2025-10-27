@@ -10,12 +10,14 @@ The project aims to reduce bandwidth waste in 360° video streaming by forecasti
 - Comprehensive **evaluation of accuracy & overhead**
 
 ## Key Directories
+
 | Folder | Description |
 |--------|--------------|
-| `utils/` | Helper modules for configs, data loading, metrics, and model building |
-| `scripts/` | Main training, tuning, and evaluation scripts |
-| `docs/` | Thesis literature review and references |
-| `data/` | Dataset splits, e.g., `user_split.json` |
+| `360FoV_Prediction_GitHub/` | Main project package containing generated setup files, configs, and structure |
+| `scripts/` | Training, tuning, and evaluation scripts for LSTM, RF, XGBoost, and classifier models |
+| `utils/` | Core utilities for configuration, data loading, metrics computation, and model building |
+| *(files in root)* | Include dissertation PDF, requirements, and entry scripts like `main.py` and `user_split.json` |
+
 
 ## Requirements
 Create a virtual environment and install dependencies:
